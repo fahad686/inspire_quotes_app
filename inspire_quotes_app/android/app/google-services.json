@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "391368699059",
+    "project_id": "quets-app",
+    "storage_bucket": "quets-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:391368699059:android:b067b87773c62bb07794c6",
+        "android_client_info": {
+          "package_name": "com.example.inspire_quotes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmOg5mwPeip1qUXYYU4dJQTcv7AgzTUhw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,2 @@
+/Users/macbook/Desktop/fahad686 github/apps for personal ac/inspire_quotes_app/inspire_quotes_app/build/.cxx/debug/4n6m331y/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/macbook/Desktop/fahad686 github/apps for personal ac/inspire_quotes_app/inspire_quotes_app/build/.cxx/debug/4n6m331y/armeabi-v7a/CMakeFiles/rebuild_cache.dir

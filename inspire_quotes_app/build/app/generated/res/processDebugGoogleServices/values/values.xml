@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">391368699059</string>
+    <string name="google_api_key" translatable="false">AIzaSyCmOg5mwPeip1qUXYYU4dJQTcv7AgzTUhw</string>
+    <string name="google_app_id" translatable="false">1:391368699059:android:b067b87773c62bb07794c6</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCmOg5mwPeip1qUXYYU4dJQTcv7AgzTUhw</string>
+    <string name="google_storage_bucket" translatable="false">quets-app.firebasestorage.app</string>
+    <string name="project_id" translatable="false">quets-app</string>
+</resources>

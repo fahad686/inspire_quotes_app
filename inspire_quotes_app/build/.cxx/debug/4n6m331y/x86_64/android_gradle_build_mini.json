@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/macbook/Documents/flutter/packages/flutter_tools/gradle/src/main/scripts/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/macbook/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/macbook/Desktop/fahad686 github/apps for personal ac/inspire_quotes_app/inspire_quotes_app/build/.cxx/debug/4n6m331y/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/macbook/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/macbook/Desktop/fahad686 github/apps for personal ac/inspire_quotes_app/inspire_quotes_app/build/.cxx/debug/4n6m331y/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}
