@@ -6,7 +6,8 @@
 ._*
 
 # Custom folder icons
-Icon
+Icon
+
 
 # Volume root files
 .DocumentRevisions-V100
@@ -218,3 +219,13 @@ playground.xcworkspace
 
 # Swift Package Manager
 # Package.resolved
+
+### App secrets (local only)
+.env
+.env.*
+!.env.example
+
+### Firebase config (do not commit)
+**/android/app/google-services.json
+**/ios/Runner/GoogleService-Info.plist
+**/macos/Runner/GoogleService-Info.plist

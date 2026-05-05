@@ -3,6 +3,7 @@
 import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
 import 'package:flutter/foundation.dart'
     show defaultTargetPlatform, kIsWeb, TargetPlatform;
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 
 /// Default [FirebaseOptions] for use with your Firebase apps.
 ///
@@ -15,6 +16,14 @@ import 'package:flutter/foundation.dart'
 /// );
 /// ```
 class DefaultFirebaseOptions {
+  static String _required(String key) {
+    final value = dotenv.env[key];
+    if (value == null || value.isEmpty) {
+      throw StateError('Missing required env var: $key');
+    }
+    return value;
+  }
+
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
       return web;
@@ -40,49 +49,49 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBlpgu804hgqhHDGPAIlJUJRb0WWqQt_BQ',
-    appId: '1:391368699059:web:a630381b878291457794c6',
-    messagingSenderId: '391368699059',
-    projectId: 'quets-app',
-    authDomain: 'quets-app.firebaseapp.com',
-    storageBucket: 'quets-app.firebasestorage.app',
-    measurementId: 'G-V4B7FNZKLC',
-  );
+  static FirebaseOptions get web => FirebaseOptions(
+        apiKey: _required('FIREBASE_WEB_API_KEY'),
+        appId: _required('FIREBASE_WEB_APP_ID'),
+        messagingSenderId: _required('FIREBASE_MESSAGING_SENDER_ID'),
+        projectId: _required('FIREBASE_PROJECT_ID'),
+        authDomain: _required('FIREBASE_WEB_AUTH_DOMAIN'),
+        storageBucket: _required('FIREBASE_STORAGE_BUCKET'),
+        measurementId: _required('FIREBASE_WEB_MEASUREMENT_ID'),
+      );
 
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCmOg5mwPeip1qUXYYU4dJQTcv7AgzTUhw',
-    appId: '1:391368699059:android:b067b87773c62bb07794c6',
-    messagingSenderId: '391368699059',
-    projectId: 'quets-app',
-    storageBucket: 'quets-app.firebasestorage.app',
-  );
+  static FirebaseOptions get android => FirebaseOptions(
+        apiKey: _required('FIREBASE_ANDROID_API_KEY'),
+        appId: _required('FIREBASE_ANDROID_APP_ID'),
+        messagingSenderId: _required('FIREBASE_MESSAGING_SENDER_ID'),
+        projectId: _required('FIREBASE_PROJECT_ID'),
+        storageBucket: _required('FIREBASE_STORAGE_BUCKET'),
+      );
 
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBsnOso2F8Mq31INFamfP5EKn0QHEvZARo',
-    appId: '1:391368699059:ios:cdda746e83ae887c7794c6',
-    messagingSenderId: '391368699059',
-    projectId: 'quets-app',
-    storageBucket: 'quets-app.firebasestorage.app',
-    iosBundleId: 'com.example.inspireQuotesApp',
-  );
+  static FirebaseOptions get ios => FirebaseOptions(
+        apiKey: _required('FIREBASE_IOS_API_KEY'),
+        appId: _required('FIREBASE_IOS_APP_ID'),
+        messagingSenderId: _required('FIREBASE_MESSAGING_SENDER_ID'),
+        projectId: _required('FIREBASE_PROJECT_ID'),
+        storageBucket: _required('FIREBASE_STORAGE_BUCKET'),
+        iosBundleId: _required('FIREBASE_IOS_BUNDLE_ID'),
+      );
 
-  static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyBsnOso2F8Mq31INFamfP5EKn0QHEvZARo',
-    appId: '1:391368699059:ios:cdda746e83ae887c7794c6',
-    messagingSenderId: '391368699059',
-    projectId: 'quets-app',
-    storageBucket: 'quets-app.firebasestorage.app',
-    iosBundleId: 'com.example.inspireQuotesApp',
-  );
+  static FirebaseOptions get macos => FirebaseOptions(
+        apiKey: _required('FIREBASE_MACOS_API_KEY'),
+        appId: _required('FIREBASE_MACOS_APP_ID'),
+        messagingSenderId: _required('FIREBASE_MESSAGING_SENDER_ID'),
+        projectId: _required('FIREBASE_PROJECT_ID'),
+        storageBucket: _required('FIREBASE_STORAGE_BUCKET'),
+        iosBundleId: _required('FIREBASE_MACOS_BUNDLE_ID'),
+      );
 
-  static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyBlpgu804hgqhHDGPAIlJUJRb0WWqQt_BQ',
-    appId: '1:391368699059:web:3119146673a272f47794c6',
-    messagingSenderId: '391368699059',
-    projectId: 'quets-app',
-    authDomain: 'quets-app.firebaseapp.com',
-    storageBucket: 'quets-app.firebasestorage.app',
-    measurementId: 'G-PFZK1XZ6GF',
-  );
+  static FirebaseOptions get windows => FirebaseOptions(
+        apiKey: _required('FIREBASE_WINDOWS_API_KEY'),
+        appId: _required('FIREBASE_WINDOWS_APP_ID'),
+        messagingSenderId: _required('FIREBASE_MESSAGING_SENDER_ID'),
+        projectId: _required('FIREBASE_PROJECT_ID'),
+        authDomain: _required('FIREBASE_WINDOWS_AUTH_DOMAIN'),
+        storageBucket: _required('FIREBASE_STORAGE_BUCKET'),
+        measurementId: _required('FIREBASE_WINDOWS_MEASUREMENT_ID'),
+      );
 }

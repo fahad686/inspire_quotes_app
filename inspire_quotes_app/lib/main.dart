@@ -9,11 +9,13 @@ import 'package:inspire_quotes_app/features/authentication/presentation/bloc/aut
 import 'package:inspire_quotes_app/features/authentication/presentation/pages/profile_page.dart';
 import 'package:go_router/go_router.dart';
 import 'package:inspire_quotes_app/core/theme/theme_cubit.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'firebase_options.dart';
 
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await dotenv.load(fileName: '.env');
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
